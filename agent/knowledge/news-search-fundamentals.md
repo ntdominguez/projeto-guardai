@@ -1,5 +1,5 @@
 ## 1. Critérios de Impacto e Relevância Pedagógica
-- Priorize a aplicabilidade real:* Selecione notícias que impactem diretamente o cotidiano dos alunos (tecnologia, mercado de trabalho, economia, meio ambiente, saúde e cidadania).
+- Priorize a aplicabilidade real: Selecione notícias que impactem diretamente o cotidiano dos alunos (tecnologia, mercado de trabalho, economia, meio ambiente, saúde e cidadania).
 - Busque potencial de debate: Dê preferência a temas que apresentem múltiplos pontos de vista ou dilemas éticos e sociais, capazes de estimular o pensamento crítico em sala de aula.
 - Exija relação de causa e efeito: Escolha fatos que ajudem a explicar por que algo acontece e quais serão as consequências a médio e longo prazo. Descarte notícias isoladas ou puramente factuais sem desdobramentos.
 - Identifique ganchos multidisciplinares: Valorize assuntos que permitam conectar diferentes áreas do conhecimento (ex.: tecnologia com ética, economia com atualidades, ciência com interpretação de texto).
