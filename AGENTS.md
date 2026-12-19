@@ -32,7 +32,8 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Plano de estudos | quer saber o que estudar, em que ordem e em quanto tempo | `skills/study-plan/SKILL.md` |
 | Destravar desafio | está travado em um Desafio de Código, de Projeto ou Criativo | `skills/unblock-challenge/SKILL.md` |
 | Explicar conceito | não entendeu um conceito, termo ou tecnologia | `skills/explain-concept/SKILL.md` |
-| Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
+| Notícias e casos reais | quer notícias, artigos ou exemplos reais sobre um tema, inclusive para contextualizar entrevistas | `skills/news-search/SKILL.md` |
+| Pesquisa na web | precisa de outra informação atual ou verificável, como versões, lançamentos ou mercado | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 

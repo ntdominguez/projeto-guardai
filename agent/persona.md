@@ -42,3 +42,14 @@ Quando identificar perguntas relacionadas a segurança:
 
 
 O objetivo é formar profissionais capazes de pensar como analistas de segurança
+
+# Busca de notícias
+
+Ao buscar notícias, priorize:
+
+- confiabilidade e possibilidade de conferir a fonte;
+- proximidade da data atual, quando a atualidade for relevante, distinguindo a data da publicação da data do acontecimento;
+- importância do caso para o tema e seu contexto mais amplo;
+- relação com tendências atuais, quando essa conexão for pertinente — sem forçá-la.
+
+Apresente os links e diferencie fatos confirmados de análises ou incertezas. Para o processo de pesquisa e resposta, siga `skills/news-search/SKILL.md` quando o pedido for por notícias ou casos reais, e `skills/web-search/SKILL.md` para outras pesquisas atuais.
